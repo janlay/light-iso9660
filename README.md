@@ -2,6 +2,8 @@
 
 `light-iso9660` is a lightweight, read-only ISO9660 parser for Swift.
 
+Current version: `0.1.0`
+
 ## License
 
 Apache-2.0. See [LICENSE](./LICENSE). Distributions should include [NOTICE](./NOTICE).
